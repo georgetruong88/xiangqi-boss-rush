@@ -1,0 +1,114 @@
+[
+  {
+    "id": "base_01",
+    "name": "Chú CSGT Núp Lùm",
+    "title": "Kẻ Bắt Lỗi Vu Vơ",
+    "quote": "Xe em đi đúng làn... nhưng thôi, gửi anh ít \"cà phê\" cho lẹ.",
+    "tier": 1,
+    "avatar": "police"
+  },
+  {
+    "id": "base_02",
+    "name": "Chị Cán Bộ Một Cửa",
+    "title": "Nữ Hoàng Giấy Tờ",
+    "quote": "Thiếu một con dấu. Về bổ sung, tuần sau quay lại xếp hàng từ đầu.",
+    "tier": 1,
+    "avatar": "official"
+  },
+  {
+    "id": "base_03",
+    "name": "Group Admin Seeding",
+    "title": "Trùm Quảng Cáo Đa Cấp",
+    "quote": "Chỉ cần đóng 2 triệu, sang tháng thành tỷ phú, tin em đi!",
+    "tier": 1,
+    "avatar": "scammer"
+  },
+  {
+    "id": "base_04",
+    "name": "Ông Chủ Tịch Phường",
+    "title": "Bạo Chúa Con Dấu Đỏ",
+    "quote": "Quy hoạch treo 20 năm là chuyện bình thường, dân cứ chờ.",
+    "tier": 2,
+    "avatar": "official"
+  },
+  {
+    "id": "base_05",
+    "name": "Dư Luận Viên #4079",
+    "title": "Bình Luận Viên Chuyên Nghiệp",
+    "quote": "Nói xấu đất nước là phản động, report tuốt cho anh.",
+    "tier": 2,
+    "avatar": "censor"
+  },
+  {
+    "id": "base_06",
+    "name": "Trạm BOT Đặt Sai Chỗ",
+    "title": "Ma Thu Phí Đường Tránh",
+    "quote": "Đường ông không đi cũng phải trả phí, luật là luật.",
+    "tier": 2,
+    "avatar": "tollbooth"
+  },
+  {
+    "id": "base_07",
+    "name": "Cò Mồi Bệnh Viện",
+    "title": "Người Bán Suất Khám Nhanh",
+    "quote": "Xếp hàng 5 tiếng hay đưa anh 500k khám liền, tuỳ em chọn.",
+    "tier": 3,
+    "avatar": "hospital_broker"
+  },
+  {
+    "id": "base_08",
+    "name": "Đại Gia Đất Nền",
+    "title": "Cường Hào Thời 4.0",
+    "quote": "Đất của dân, nhưng sổ đỏ đứng tên anh rồi, kiện cũng thua.",
+    "tier": 3,
+    "avatar": "landlord"
+  },
+  {
+    "id": "base_09",
+    "name": "Kiểm Duyệt Mạng Ẩn Danh",
+    "title": "Tay Xoá Bài Vô Hình",
+    "quote": "Bài em vừa đăng đã bay màu, lý do: \"vi phạm tiêu chuẩn cộng đồng\".",
+    "tier": 3,
+    "avatar": "censor"
+  },
+  {
+    "id": "base_10",
+    "name": "Chatbot Tuyên Truyền 4.0",
+    "title": "AI Định Hướng Dư Luận",
+    "quote": "Mọi ý kiến trái chiều đều đã được xử lý êm đẹp.",
+    "tier": 4,
+    "avatar": "propaganda_bot"
+  },
+  {
+    "id": "base_11",
+    "name": "Trưởng Công An Xã Về Hưu Vẫn Có Quyền",
+    "title": "Bóng Ma Quyền Lực Cũ",
+    "quote": "Anh nghỉ hưu rồi nhưng số điện thoại vẫn gọi được ai cũng sợ.",
+    "tier": 4,
+    "avatar": "police"
+  },
+  {
+    "id": "base_12",
+    "name": "Chủ Doanh Nghiệp Sân Sau",
+    "title": "Vua Đấu Thầu",
+    "quote": "Gói thầu này chỉ có công ty anh đủ \"năng lực\" thôi.",
+    "tier": 5,
+    "avatar": "landlord"
+  },
+  {
+    "id": "base_13",
+    "name": "Ông Nghị Gật",
+    "title": "Người Giơ Tay Đúng Lúc",
+    "quote": "100% biểu quyết thông qua, không ai có ý kiến khác cả.",
+    "tier": 5,
+    "avatar": "official"
+  },
+  {
+    "id": "base_final",
+    "name": "Hệ Thống",
+    "title": "Trùm Cuối - Cái Bóng Bao Trùm Mọi Thứ",
+    "quote": "Mày tưởng thắng ván cờ này là xong à? Tao là cả một hệ thống.",
+    "tier": 10,
+    "avatar": "final_boss"
+  }
+]
